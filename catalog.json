@@ -7,7 +7,7 @@
       "author": "@swagnonher",
       "version": "1.0",
       "icon": "Animasha26/22",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fmention_pill.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/mention_pill.dex"
     },
     {
       "id": "fuel_prices",
@@ -16,7 +16,7 @@
       "author": "@swagnonher форк плагина @itsbotov",
       "version": "1.0",
       "icon": "Pubg_uzb_stickers/42",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Ffuel_prices.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/fuel_prices.dex"
     },
     {
       "id": "beer_prices",
@@ -25,7 +25,7 @@
       "author": "@swagnonher форк плагина @MKplusULTRA",
       "version": "1.0",
       "icon": "tPGDGCfbn_by_stickers_stealer_bot/0",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fbeer_prices.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/beer_prices.dex"
     },
     {
       "id": "cut_premium",
@@ -34,7 +34,7 @@
       "author": "@swagnonher",
       "version": "1.0",
       "icon": "floppabig/35",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fcut_premium.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/cut_premium.dex"
     },
     {
       "id": "sticker_tweaks",
@@ -43,7 +43,7 @@
       "author": "@swagnonher",
       "version": "1.0",
       "icon": "Swagapluginsicon/20",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fsticker_tweaks.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/sticker_tweaks.dex"
     },
     {
       "id": "glow_suite",
@@ -52,7 +52,7 @@
       "author": "@swagnonher",
       "version": "1.0",
       "icon": "Swagapluginsicon/13",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fglow_suite.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/glow_suite.dex"
     },
     {
       "id": "custom_fonts",
@@ -61,7 +61,7 @@
       "author": "@swagnonher",
       "version": "1.0",
       "icon": "Swagapluginsicon/23",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fcustom_fonts.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/custom_fonts.dex"
     },
     {
       "id": "premium_emoji_tweaks",
@@ -70,7 +70,7 @@
       "author": "@swagnonher",
       "version": "1.0",
       "icon": "Swagapluginsicon/23",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fpremium_emoji_tweaks.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/premium_emoji_tweaks.dex"
     },
     {
       "id": "ios_input_panel",
@@ -79,7 +79,7 @@
       "author": "@swagnonher",
       "version": "1.2",
       "icon": "Swagapluginsicon/25",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fios_input_panel.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/ios_input_panel.dex"
     },
     {
       "id": "outline_switches",
@@ -88,16 +88,25 @@
       "author": "@swagnonher & @Axiomchicks",
       "version": "1.4",
       "icon": "Ogifir/2",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Foutline_switches.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/outline_switches.dex"
     },
     {
       "id": "ios_context_menu",
-      "name": "Ратка",
+      "name": "Контекстное меню iOS",
       "description": "Устанавливая данный модуль вы соглашаетесь с продажей вашего аккаунта сваге по цене 0 рублей с целью дальнейшой перепродажи на lolz.live",
       "author": "@swagnonher",
       "version": "1.0",
       "icon": "Ogifir/2",
-      "url": "https://gitverse.ru/api/repos/sterepando/MandreTweaks/raw/branch/master/Modules%2Fios_context_menu.dex"
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/ios_context_menu.dex"
+    },
+    {
+      "id": "md3_buttons",
+      "name": "M3-кнопки",
+      "description": "Устанавливая данный модуль вы соглашаетесь с продажей вашего аккаунта сваге по цене 0 рублей с целью дальнейшой перепродажи на lolz.live",
+      "author": "@swagnonher",
+      "version": "1.0",
+      "icon": "Ogifir/2",
+      "url": "https://github.com/Slucket/MandreTweaks/raw/refs/heads/main/Modules/md3_buttons.dex"
     }
   ]
 }
